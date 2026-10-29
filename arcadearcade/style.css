@@ -7,7 +7,7 @@ body{
 #site{
 	height: 1500px;
 	margin: 0 auto;
-	width: 1400px;
+	width: 1600px;
 }
 
 #title{
@@ -34,7 +34,52 @@ body{
   text-align: center;
 }
 
+.hypercasino{
+	height: 400px;
+  width: 400px;
+  
+  color: #000000;
+  background-image: url("hypercasinosuitlogo.png");
+  display: inline-block;
+  font-size: 40px;
+  text-align: center;
+}
 
+.hypercasinobg{
+	background-color: #000000;
+	padding: 5px;
+}
+
+.curtain{
+	height: 1080px;
+	width: 1920px;
+	position: relative;
+	display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.theatre{
+	height: 300px;
+  width: 400px;
+  
+  color: #000000;
+  background-image: url("curtain.png");
+  display: inline-block;
+  font-size: 40px;
+  text-align: center;
+}
+
+.nowhere{
+	height: 300px;
+  width: 300px;
+  
+  color: #000000;
+  background-image: url("nowherelab.png");
+  display: inline-block;
+  font-size: 40px;
+  text-align: center;
+}
 
 .dreydl {
   height: 400px;
