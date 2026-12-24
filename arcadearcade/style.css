@@ -50,13 +50,26 @@ body{
 	padding: 5px;
 }
 
+@keyframes curtainUp{
+	from{top: 0px;}
+	to{top: -2000px;}
+}
+
 .curtain{
 	height: 1080px;
 	width: 1920px;
-	position: relative;
-	display: block;
-  margin-left: auto;
-  margin-right: auto;
+	position: absolute;
+	
+  animation-name: curtainUp;
+  animation-duration: 8s;
+  animation-delay: 5s;
+  animation-fill-mode: forwards;
+}
+
+.theatrevid{
+	position: absolute;
+	top: 100px;
+	left: 600px;
 }
 
 .theatre{
@@ -76,6 +89,17 @@ body{
   
   color: #000000;
   background-image: url("nowherelab.PNG");
+  display: inline-block;
+  font-size: 40px;
+  text-align: center;
+}
+
+.oo{
+	height: 300px;
+  width: 300px;
+  
+  color: #000000;
+  background-image: url("oo.png");
   display: inline-block;
   font-size: 40px;
   text-align: center;
